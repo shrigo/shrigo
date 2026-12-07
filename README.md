@@ -15,6 +15,7 @@ I architect, build, and harden enterprise security systems—spanning **AI & Age
 ### Open-Source Security & AI Engineering
 | Repository | Focus | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **Claude MCP Agent Harness** | Standards-compliant MCP stdio Server, Claude SDK Orchestrator (Prompt Caching + Bedrock), HMAC-SHA256 HITL Gate & Eval Harness | Python · Anthropic SDK · MCP · CI | [Repo](https://github.com/shrigo/claude-mcp-agent-harness) |
 | **AI Security Guardrails** | Dual-Stage LLM Guardrails & MCP Tool-Call Policy Validator | Python · GitHub Actions CI | [Repo](https://github.com/shrigo/ai-security-guardrails) |
 | **AppSec Posture Automation** | AppSec CI/CD Posture Scorer & Release Gates (PosturePilot-aligned) | Python · GitHub Actions CI | [Repo](https://github.com/shrigo/appsec-posture-automation) |
 | **Enterprise Vuln Management** | CVSS+EPSS+KEV Prioritizer, SQL Reachability, CIS Audits & AI TMaC | Python · SQL · Bash · PowerShell | [Repo](https://github.com/shrigo/enterprise-vuln-management) |
