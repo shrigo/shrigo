@@ -12,16 +12,23 @@ I architect, build, and harden enterprise security systems—spanning **AI & Age
 
 ---
 
-### Featured Live Projects
-| Project | Focus | Stack | Link |
+### Open-Source Security & AI Engineering
+| Repository | Focus | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **AIMIT** | Cybersecurity & AI Security Architecture Knowledge Platform | Next.js · TypeScript · Tailwind | [aimit.pro](https://www.aimit.pro) |
-| **PosturePilot** | Cybersecurity Posture & Risk Visibility Platform | Next.js 16 · PostgreSQL · Prisma · Recharts | [posturepilot.io](https://posturepilot.io) · [Repo](https://github.com/shrigo/posturepilot) |
-| **AITrendz** | Applied Frontier AI, Model Economics & Tech Frontier Matrix (Data Studio & API) | Next.js · TypeScript · Analytics API | [aitrendz.tech](https://www.aitrendz.tech) |
-| **AIdeCore** | Voice-First Agentic AI Platform with Human-in-the-Loop (HITL) Execution Guardrails | Next.js · TypeScript · Agentic Workflows | [aidecore.app](https://aidecore.app) |
 | **AI Security Guardrails** | Dual-Stage LLM Guardrails & MCP Tool-Call Policy Validator | Python · GitHub Actions CI | [Repo](https://github.com/shrigo/ai-security-guardrails) |
 | **AppSec Posture Automation** | AppSec CI/CD Posture Scorer & Release Gates (PosturePilot-aligned) | Python · GitHub Actions CI | [Repo](https://github.com/shrigo/appsec-posture-automation) |
 | **Enterprise Vuln Management** | CVSS+EPSS+KEV Prioritizer, SQL Reachability, CIS Audits & AI TMaC | Python · SQL · Bash · PowerShell | [Repo](https://github.com/shrigo/enterprise-vuln-management) |
+| **PosturePilot** | Cybersecurity Posture & Risk Visibility Platform | Next.js 16 · TypeScript · PostgreSQL · Prisma | [Repo](https://github.com/shrigo/posturepilot) |
+
+---
+
+### Live Platforms (GenAgeAI)
+| Platform | Focus | Stack | Live URL |
+| :--- | :--- | :--- | :--- |
+| **AIMIT** | Cybersecurity & AI Security Architecture Knowledge Platform | Next.js · TypeScript · Tailwind | [aimit.pro](https://www.aimit.pro) |
+| **PosturePilot** | AI-Assisted Application & Cloud Security Posture Platform | Next.js 16 · PostgreSQL · Prisma · Recharts | [posturepilot.io](https://posturepilot.io) |
+| **AITrendz** | Applied Frontier AI, Model Economics & Tech Frontier Matrix (Data Studio & API) | Next.js · TypeScript · Analytics API | [aitrendz.tech](https://www.aitrendz.tech) |
+| **AIdeCore** | Voice-First Agentic AI Platform with Human-in-the-Loop (HITL) Execution Guardrails | Next.js · TypeScript · Agentic Workflows | [aidecore.app](https://aidecore.app) |
 
 ---
 
